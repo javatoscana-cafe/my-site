@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javatoscana Garden Cafe | Tanjung Barat, Jakarta</title>
+<meta name="claude:search" content="Guest website for a garden cafe with a Javanese kitchen in Tanjung Barat, Jakarta. Browse the menu, add dishes to a cart, pick a table, then send the order or a seat request to the cafe by WhatsApp. Warm green and cream design. Similar to a restaurant QR menu site.">
+<meta name="description" content="Garden cafe with a Javanese kitchen in Tanjung Barat, South Jakarta. Order from your table, reserve a seat and plan your visit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%231F3D2F%27/%3E%3Cpath d=%27M8 24C8 14 14 8 24 8 24 18 18 24 8 24Z%27 fill=%27%23E8B79F%27/%3E%3C/svg%3E">
+<style>
+:root{--g:#1F3D2F;--g2:#2F5D46;--cream:#F6F1E7;--sand:#EADFC9;--clay:#A8482A;--ink:#1F2A22;--peach:#E8B79F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0}
+a{color:var(--clay)}a:hover{color:#7C3219}
+button,select,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #E39B2D;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{background:var(--g);color:var(--cream);position:sticky;top:0;z-index:5}
+.top .in{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.logo{font-family:Georgia,serif;font-size:22px;color:var(--cream);text-decoration:none}
+.logo small{font:600 12px system-ui;letter-spacing:2px;text-transform:uppercase;opacity:.85;margin-left:6px}
+nav{display:flex;flex-wrap:wrap;gap:2px 6px}
+nav a{color:var(--cream);text-decoration:none;padding:10px 10px;min-height:44px;display:inline-flex;align-items:center;font-size:15px}
+nav a:hover,nav a[aria-current=page]{background:rgba(255,255,255,.14);color:#fff}
+.badge{background:var(--peach);color:var(--ink);border-radius:99px;padding:0 8px;margin-left:6px;font-size:13px;font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 20px 72px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 22px;font-weight:600;border:2px solid var(--g2);background:var(--g2);color:#fff;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--g);color:#fff}
+.btn.alt{background:transparent;color:var(--g2)}.btn.alt:hover{background:var(--sand);color:var(--g)}
+.btn.peach{background:var(--peach);border-color:var(--peach);color:var(--ink)}.btn.peach:hover{background:#f0c8b5;color:var(--ink)}
+.btn.small{min-height:44px;padding:6px 14px;font-size:15px}
+.hero{background:var(--g);color:var(--cream)}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.eyebrow{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--peach);font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.1;margin:12px 0 16px}
+.art{flex:1 1 340px;min-width:0;aspect-ratio:4/3;background:#2F5D46;display:flex;align-items:center;justify-content:center}
+.strip{background:var(--sand)}.strip .wrap{padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:16px 40px}
+.strip div{flex:1 1 200px}
+h2.t{font-size:clamp(28px,4vw,40px);color:var(--g2);margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:#fff;border:1px solid #DDD3BE;padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{font:600 18px system-ui}
+.muted{color:#4A5A4F;font-size:15px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.tab{min-height:44px;padding:8px 18px;border:2px solid var(--g2);background:transparent;color:var(--g2);font-weight:600;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--g2);color:#fff}
+.step{display:inline-flex;align-items:center;border:2px solid var(--g2);background:#fff}
+.step button{width:44px;height:44px;border:0;background:transparent;font-size:22px;cursor:pointer;color:var(--g2)}
+.step button:hover{background:var(--sand)}
+.step span{min-width:32px;text-align:center;font-weight:700}
+.chip{display:inline-flex;gap:8px;align-items:center;background:var(--sand);padding:8px 14px;font-weight:600}
+.quote{background:#2A4D3C;padding:22px;margin:0;color:var(--cream)}
+.quote blockquote{margin:0 0 12px;font:19px/1.45 Georgia,serif}.quote figcaption{color:var(--peach);font-size:14px}
+.reviews{background:var(--g);color:var(--cream)}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field input,.field select,.field textarea{border:2px solid #9FB3A4;background:#fff;padding:10px 12px;min-height:44px;width:100%}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.split{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.split>*{min-width:0}
+.line{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #DDD3BE}
+.st{display:inline-block;padding:2px 12px;font-weight:700;font-size:14px;border:2px solid}
+.st.Pending{background:#FFF1CC;border-color:#8A5A00;color:#5E3D00}
+.st.Diproses{background:#DCEBFA;border-color:#1D5A99;color:#0F3F70}
+.st.Selesai{background:#DAF0DF;border-color:#2B7A3F;color:#175A2A}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;align-items:start}
+.col{background:#EFE7D6;padding:14px;display:flex;flex-direction:column;gap:12px;min-height:160px}
+.ord{background:#fff;border:1px solid #DDD3BE;padding:14px;display:flex;flex-direction:column;gap:8px}
+.ord ul{margin:0;padding-left:20px}
+.qr{background:#fff;padding:12px;border:1px solid #DDD3BE;text-align:center}
+.qr svg{width:100%;max-width:180px;height:auto}
+.ph{aspect-ratio:4/3;display:flex;align-items:flex-end;padding:14px;font-weight:600;color:var(--ink)}
+.note{background:#FFF8E3;border-left:4px solid #C9962B;padding:12px 16px;font-size:15px}
+pre.msg{white-space:pre-wrap;background:#fff;border:1px solid #DDD3BE;padding:14px;margin:0;font:14px/1.5 ui-monospace,Menlo,monospace}
+footer{background:#1F2A22;color:#D9D3C5;font-size:14px}footer .in{max-width:1120px;margin:0 auto;padding:24px 20px;display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+.sr{position:absolute;left:-9999px}
+
+.hpf{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="#home">Javatoscana<small>Garden Cafe</small></a>
+<nav id="nav" aria-label="Main"></nav>
+</div></header>
+<main id="app" tabindex="-1"><div class="wrap"><p>Loading the menu...</p></div></main>
+<footer><div class="in"><div>Javatoscana Garden Cafe, Tanjung Barat, Jakarta</div><div>No cookies and no tracking. Orders and seat requests go to the cafe by WhatsApp.</div></div></footer>
+<script>
+(function(){
+"use strict";
+var M={cats:[],items:[],prices:{},wa:"",hours:""};
+var KEY="jt_guest_v2",mem=null;
+function fresh(){return{cart:{},table:"",name:"",note:"",pay:"qris",mine:[],res:[],last:null,seq:0,hist:[],seatMsg:""};}
+function load(){try{var s=localStorage.getItem(KEY);if(s)return Object.assign(fresh(),JSON.parse(s));}catch(e){}return mem||fresh();}
+var S=load();
+function save(){mem=S;try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+var D={orders:{},res:{}};
+var STATIC=true;var SMENU={"cats":[["jv","Javanese kitchen"],["gr","Grill, wok and pasta"],["dr","Drinks and sweets"]],"items":[{"id":"mangut-manyung","c":"jv","n":"Mangut manyung","d":"Big fish head in a spicy coconut soup."},{"id":"mangut-pari","c":"jv","n":"Mangut pari","d":"The same spicy soup made with stingray."},{"id":"soto-kudus","c":"jv","n":"Soto Kudus","d":"Kudus-style soto."},{"id":"soto-kerbau","c":"jv","n":"Soto kerbau","d":"Buffalo soto."},{"id":"sop-iga","c":"jv","n":"Sop iga","d":"Rib soup."},{"id":"garang-asam","c":"jv","n":"Garang asam ayam kampung","d":"Free-range chicken in a sour broth."},{"id":"mie-goreng-jawa","c":"jv","n":"Mie goreng Jawa","d":"Javanese fried noodles."},{"id":"nasi-goreng-ayam","c":"gr","n":"Nasi goreng ayam","d":"Chicken fried rice."},{"id":"nila-bakar","c":"gr","n":"Grilled tilapia","d":"Grilled fish."},{"id":"bawal-bakar","c":"gr","n":"Grilled pomfret","d":"Grilled fish, recommended by guests."},{"id":"bebek-goreng","c":"gr","n":"Fried duck with sambal","d":"Fried duck with spicy chili sauce."},{"id":"salmon-dabu","c":"gr","n":"Salmon dabu","d":"Salmon, dabu style."},{"id":"pasta","c":"gr","n":"Pasta","d":"Ask the team which pasta is on today."},{"id":"latte","c":"dr","n":"Cafe latte","d":"Hot or iced."},{"id":"kopi-gula-aren","c":"dr","n":"Palm sugar coffee","d":"Coffee with palm sugar."},{"id":"matcha","c":"dr","n":"Matcha","d":"Non-coffee option."},{"id":"tiramisu","c":"dr","n":"Poured tiramisu","d":"A dessert guests rave about."}],"prices":{},"wa":"","hours":""};
+var REVIEWS=[
+["The place is comfortable, cozy, cool, and shady. The food is delicious, especially the mangut.","Diana Rahima"],
+["Comfortable for meetups or WFC. The food is delicious and the portions are generous.","Margaretha Healthy"],
+["The buffalo soto is the best, with delicious flavors and a comfortable atmosphere.","Anang Wijaya"],
+["I ordered the rib soup and it was the best rib soup for me.","Hana ree"],
+["The service was top-notch. The food was delicious and the prices were reasonable.","Raina Siregar"],
+["Great for family gatherings, friends, or office events. Friendly and fast service.","Andi Haryanto"]];
+var ROUTES=[["home","Home"],["menu","Menu"],["gallery","Gallery"],["visit","Visit and reserve"],["orders","My orders"],["cart","Cart"]];
+
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function rp(n){return "Rp "+Number(n).toLocaleString("id-ID");}
+function item(id){for(var i=0;i<M.items.length;i++)if(M.items[i].id===id)return M.items[i];return null;}
+function cartLines(){var o=[];for(var id in S.cart){var m=item(id);if(m&&S.cart[id]>0)o.push({id:id,n:m.n,q:S.cart[id],p:M.prices[id]});}return o;}
+function cartCount(){return cartLines().reduce(function(a,l){return a+l.q;},0);}
+function totalText(lines){var t=0,miss=false;lines.forEach(function(l){if(typeof l.p==="number")t+=l.p*l.q;else miss=true;});if(!lines.length)return "";if(miss&&t===0)return "Prices to be confirmed";return rp(t)+(miss?" + items still to be priced":"");}
+function orderText(o){var L=["Order #"+o.num+" - Table "+o.table];if(o.name)L.push("Name: "+o.name);o.items.forEach(function(i){L.push(i.q+"x "+i.n);});if(o.note)L.push("Note: "+o.note);L.push("Total: "+o.totalText);return L.join("\n");}
+function copy(text,btn){var o=btn.getAttribute("data-l")||btn.textContent;btn.setAttribute("data-l",o);var d=function(ok){btn.textContent=ok?"Copied":"Select the text above and copy it";setTimeout(function(){btn.textContent=o;},2000);};try{navigator.clipboard.writeText(text).then(function(){d(true);},function(){d(false);});}catch(e){d(false);}}
+function waUrl(t){return M.wa?"https://wa.me/"+M.wa+"?text="+encodeURIComponent(t):"";}
+function today(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
+function api(path,opt){return fetch("/api/"+path,opt).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Something went wrong.");return j;});});}
+function post(path,body){return api(path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});}
+
+function nav(cur){$("nav").innerHTML=ROUTES.map(function(r){var b=r[0]==="cart"&&cartCount()?'<span class="badge" aria-label="'+cartCount()+' items">'+cartCount()+"</span>":"";return '<a href="#'+r[0]+'"'+(r[0]===cur?' aria-current="page"':"")+">"+r[1]+b+"</a>";}).join("");}
+function tableChip(){return S.table?'<span class="chip">Table '+esc(S.table)+"</span>":"";}
+function stBadge(s){return '<span class="st '+esc(s)+'">'+esc(s)+"</span>";}
+
+function vHome(){
+  var rev=REVIEWS.map(function(r){return '<figure class="quote"><blockquote>'+esc(r[0])+"</blockquote><figcaption>"+esc(r[1])+"</figcaption></figure>";}).join("");
+  return '<section class="hero"><div class="wrap"><div style="flex:1 1 420px;min-width:0"><div class="eyebrow">Tanjung Barat, South Jakarta</div><h1>Eat slowly, among the plants.</h1>'+
+  '<p style="font-size:19px;max-width:520px;margin:0 0 24px">A shady garden cafe with a Javanese kitchen. Come for the mangut and soto, stay for the fish pond, the cool air and a warm beras kencur welcome drink.</p>'+
+  '<div class="row"><a class="btn peach" href="#menu">Order from your table</a><a class="btn alt" style="color:var(--cream);border-color:var(--cream)" href="#visit">Reserve a seat</a></div></div>'+
+  '<div class="art" role="img" aria-label="Garden illustration"><svg viewBox="0 0 400 300" width="100%" height="100%" aria-hidden="true"><rect width="400" height="300" fill="#2F5D46"/><circle cx="310" cy="70" r="34" fill="#E8B79F"/><path d="M0 250 Q100 200 200 245 T400 230 V300 H0Z" fill="#1F3D2F"/><g fill="#CFE0D4"><path d="M70 250 C40 190 60 140 100 120 C110 170 100 215 70 250Z"/><path d="M110 250 C130 200 170 170 210 170 C200 210 160 240 110 250Z"/><path d="M250 250 C240 190 270 150 320 140 C325 190 300 230 250 250Z"/></g></svg></div></div></section>'+
+  '<section class="strip"><div class="wrap"><div><strong>Welcome drink</strong><br>Warm beras kencur on arrival</div><div><strong>Indoor and outdoor</strong><br>Air-conditioned room or shady garden</div><div><strong>Prayer rooms</strong><br>Separate for men and women</div><div><strong>Meetings</strong><br>Private room for up to 40 guests</div></div></section>'+
+  '<section class="wrap"><h2 class="t">Order without waiting</h2><p style="max-width:640px;margin:0 0 20px">Scan the QR code on your table, pick your dishes and send the order to the kitchen. No sign-up needed.</p><div class="grid"><div class="card"><h3>1. Scan your table</h3><div class="muted">Your table number is filled in for you.</div></div><div class="card"><h3>2. Choose your dishes</h3><div class="muted">Browse by category and add to your cart.</div></div><div class="card"><h3>3. Send and track</h3><div class="muted">'+(STATIC?"Send the ready-made order message to the cafe on WhatsApp and the kitchen gets started.":"The kitchen sees it straight away. Follow the status: Pending, Diproses, Selesai.")+'</div></div></div><p style="margin-top:24px"><a class="btn" href="#menu">Open the menu</a></p></section>'+
+  '<section class="reviews"><div class="wrap"><h2 class="t" style="color:var(--cream)">What guests say</h2><p style="margin:0 0 28px;color:#CFE0D4">Selected Google Maps reviews. Several are translated from Indonesian.</p><div class="grid">'+rev+"</div></div></section>";
+}
+
+var tab="";
+function vMenu(){
+  if(!tab&&M.cats.length)tab=M.cats[0][0];
+  var tabs=M.cats.map(function(c){return '<button class="tab" data-tab="'+c[0]+'" aria-pressed="'+(c[0]===tab)+'">'+esc(c[1])+"</button>";}).join("");
+  var cards=M.items.filter(function(m){return m.c===tab;}).map(function(m){var q=S.cart[m.id]||0,p=M.prices[m.id];
+    return '<div class="card"><h3>'+esc(m.n)+'</h3><div class="muted">'+esc(m.d)+"</div>"+(typeof p==="number"?"<div><strong>"+rp(p)+"</strong></div>":"")+'<div class="row" style="margin-top:auto"><div class="step" role="group" aria-label="Quantity of '+esc(m.n)+'"><button data-dec="'+m.id+'" aria-label="Remove one '+esc(m.n)+'">&minus;</button><span aria-live="polite">'+q+'</span><button data-inc="'+m.id+'" aria-label="Add one '+esc(m.n)+'">+</button></div></div></div>';}).join("");
+  var n=cartCount(),hasP=Object.keys(M.prices).length;
+  return '<div class="wrap"><div class="row" style="justify-content:space-between"><h2 class="t">Menu</h2>'+tableChip()+'</div><p class="muted" style="margin:0">Indonesian comfort food first, with pasta and Western plates too.'+(hasP?"":" Prices are being added: the team will confirm them when your order arrives.")+'</p><div class="tabs" role="group" aria-label="Menu categories">'+tabs+'</div><div class="grid">'+cards+'</div><div class="row" style="margin-top:32px"><a class="btn'+(n?"":" alt")+'" href="#cart">'+(n?"View cart ("+n+" item"+(n>1?"s":"")+")":"Your cart is empty")+"</a></div></div>";
+}
+
+function vCart(){
+  var lines=cartLines();
+  if(!lines.length&&S.last)return vDone(S.last);
+  if(!lines.length)return '<div class="wrap"><h2 class="t">Your cart</h2><p>Nothing here yet.</p><a class="btn" href="#menu">Browse the menu</a></div>';
+  var tbl='<option value="">Choose your table</option>';for(var i=1;i<=40;i++)tbl+='<option value="'+i+'"'+(String(S.table)===String(i)?" selected":"")+">Table "+i+"</option>";tbl+='<option value="Takeaway"'+(S.table==="Takeaway"?" selected":"")+">Takeaway</option>";
+  var ls=lines.map(function(l){return '<div class="line"><div><strong>'+esc(l.n)+"</strong>"+(typeof l.p==="number"?'<div class="muted">'+rp(l.p)+" each</div>":"")+'</div><div class="step"><button data-dec="'+l.id+'" aria-label="Remove one '+esc(l.n)+'">&minus;</button><span>'+l.q+'</span><button data-inc="'+l.id+'" aria-label="Add one '+esc(l.n)+'">+</button></div></div>';}).join("");
+  var pays=[["qris","QRIS (simulated)"],["card","Card (simulated)"],["cash","Pay at the counter"]].map(function(p){return '<label class="row" style="margin-bottom:8px;min-height:44px"><input type="radio" name="pay" value="'+p[0]+'"'+(S.pay===p[0]?" checked":"")+' style="width:22px;height:22px"> '+p[1]+"</label>";}).join("");
+  return '<div class="wrap"><h2 class="t">Your cart</h2><div class="split"><div style="flex:1 1 380px">'+ls+'<div class="line"><strong>Total</strong><strong id="tot">'+esc(totalText(lines))+'</strong></div></div><div style="flex:1 1 340px"><div class="field"><label for="tb">Table number</label><select id="tb">'+tbl+'</select></div><div class="field"><label for="nm">Name (optional)</label><input id="nm" autocomplete="off" maxlength="40" value="'+esc(S.name)+'"></div><div class="field"><label for="nt">Notes for the kitchen (optional)</label><textarea id="nt" rows="3" maxlength="200">'+esc(S.note)+'</textarea></div><h3 style="margin:20px 0 6px">Checkout</h3><fieldset style="border:0;padding:0;margin:0"><legend class="sr">Payment method</legend>'+pays+'</fieldset><div class="note" style="margin:8px 0 16px">Payment here is a simulation. No money is charged and no card details are collected. The team will bill you at the table.</div><div class="hpf" aria-hidden="true"><label>Leave empty<input id="hp" tabindex="-1" autocomplete="off"></label></div><div id="err" role="alert" style="color:#9B2C1A;font-weight:600;min-height:24px"></div><button class="btn" id="place">Send order to the kitchen</button></div></div></div>';
+}
+function vDone(o){
+  var text=orderText(o),link=waUrl(text);
+  if(STATIC){return '<div class="wrap"><h2 class="t">Your order is ready to send</h2><p>Order <strong>#'+esc(o.num)+'</strong> for <strong>Table '+esc(o.table)+'</strong>. <strong>Send it to the team now so the kitchen can start.</strong></p><pre class="msg" id="otext">'+esc(text)+'</pre><div class="row" style="margin-top:14px">'+(link?'<a class="btn" href="'+esc(link)+'">Send on WhatsApp</a>':'<button class="btn" id="cpo">Copy order message</button>')+'<a class="btn alt" href="#menu" id="more">Order more</a></div>'+(link?"":'<p class="note" style="margin-top:14px">The cafe WhatsApp number has not been added yet. Copy the message and send it to the team.</p>')+'</div>';}
+  return '<div class="wrap"><h2 class="t">Order sent</h2><p>Your order is <strong>#'+esc(o.num)+'</strong> for <strong>Table '+esc(o.table)+'</strong>. The kitchen can see it now.</p><p>Status: <span id="dstat">'+stBadge(o.status||"Pending")+'</span></p><p class="muted">Payment: '+esc(o.payLabel)+'</p><pre class="msg">'+esc(text)+'</pre><div class="row" style="margin-top:14px"><a class="btn" href="#orders">Track my orders</a><a class="btn alt" href="#menu" id="more">Order more</a>'+(link?'<a class="btn alt" href="'+esc(link)+'">Also message us on WhatsApp</a>':"")+"</div></div>";
+}
+
+function orderCard(o){var t=o.ts?new Date(o.ts).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"";return '<div class="ord"><div class="row" style="justify-content:space-between"><strong>#'+esc(o.num)+" &middot; Table "+esc(o.table)+"</strong>"+stBadge(o.status)+'</div><div class="muted">'+esc(t)+"</div><ul>"+o.items.map(function(i){return "<li>"+esc(i.q)+"x "+esc(i.n)+"</li>";}).join("")+'</ul><div class="muted">'+esc(o.totalText)+'</div><div><button class="btn alt small" data-re="'+esc(o.id)+'">Order again</button></div></div>';}
+function ordList(){if(STATIC){var h=(S.hist||[]).slice().reverse();return h.length?h.map(orderCard).join(""):"<p>No orders yet on this device.</p>";}var os=S.mine.map(function(m){return D.orders[m];}).filter(Boolean).reverse();return os.length?os.map(orderCard).join(""):"<p>"+(S.mine.length?"Loading...":"No orders yet on this device.")+"</p>";}
+function vOrders(){return '<div class="wrap"><h2 class="t">My orders</h2><p class="muted">'+(STATIC?"Orders you made on this phone. Send each one to the cafe on WhatsApp.":"Status moves from Pending to Diproses (being prepared) to Selesai (done). It updates by itself.")+'</p><div class="grid" id="ordList" style="margin-top:20px">'+ordList()+"</div></div>";}
+
+function resList(){if(STATIC){if(!S.seatMsg)return "";var l=waUrl(S.seatMsg);return '<h3 style="margin:24px 0 10px">Your seat request</h3><pre class="msg">'+esc(S.seatMsg)+'</pre><div class="row" style="margin-top:12px">'+(l?'<a class="btn" href="'+esc(l)+'">Send on WhatsApp</a>':'<button class="btn" id="cps">Copy seat request</button>')+"</div>"+(l?"":'<p class="note" style="margin-top:12px">The cafe WhatsApp number has not been added yet. Copy the message and send it to the team.</p>');}var rs=S.res.map(function(m){return D.res[m];}).filter(Boolean).reverse();return rs.length?'<h3 style="margin:24px 0 10px">Your seat requests</h3>'+rs.map(function(r){return '<div class="ord" style="margin-bottom:10px"><div class="row" style="justify-content:space-between"><strong>#'+esc(r.num)+" &middot; "+esc(r.party)+" guest"+(r.party>1?"s":"")+'</strong><span class="st '+(r.status==="Dikonfirmasi"?"Selesai":r.status==="Ditolak"?"Pending":"Diproses")+'">'+esc(r.status)+'</span></div><div class="muted">'+esc(r.day)+" at "+esc(r.hour)+"</div></div>";}).join(""):"";}
+function vVisit(){
+  var map="https://www.google.com/maps/search/?api=1&query=Javatoscana+Garden+Cafe+Tanjung+Barat+Jakarta";
+  var sp=[["The garden","Shady outdoor tables, a fish pond, and a few animals: iguanas, birds and an owl. Smoking is outdoors."],["The indoor room","Air-conditioned, with big tables, book shelves, power outlets and Wi-Fi."],["The meeting room","Seats up to 40 for reunions, meetings and family gatherings. Has a projector and air-conditioning."]];
+  return '<div class="wrap"><h2 class="t">Visit and reserve a seat</h2><div class="split"><div style="flex:1 1 340px;display:flex;flex-direction:column;gap:14px"><div><strong>Where</strong><br>Jl. Tanjung Barat, South Jakarta, near Tanjung Barat Station. It sits on the main road, so go slowly: the U-turn is a way off.</div><div><strong>Opening hours</strong><br>'+esc(M.hours||"[CONFIRM OPENING HOURS]")+'</div><div><strong>Parking</strong><br>Free, but limited for cars.</div><div><a class="btn alt" href="'+map+'">Open in Google Maps</a></div>'+
+  '<form id="rf" style="background:#fff;border:1px solid #DDD3BE;padding:18px;margin-top:8px" novalidate><h3 style="margin:0 0 12px">Ask for a seat</h3>'+
+  '<div class="field"><label for="rn">Your name</label><input id="rn" maxlength="60" autocomplete="name"></div>'+
+  '<div class="field"><label for="rp">Phone, so we can confirm (optional)</label><input id="rp" maxlength="20" inputmode="tel" autocomplete="tel"></div>'+
+  '<div class="row" style="align-items:flex-start"><div class="field" style="flex:1 1 110px"><label for="rg">Guests</label><input id="rg" type="number" min="1" max="40" value="2"></div><div class="field" style="flex:1 1 150px"><label for="rd">Date</label><input id="rd" type="date" min="'+today()+'"></div><div class="field" style="flex:1 1 120px"><label for="rt">Time</label><input id="rt" type="time"></div></div>'+
+  '<div class="field"><label for="rx">Note (optional)</label><textarea id="rx" rows="2" maxlength="200"></textarea></div><div class="hpf" aria-hidden="true"><label>Leave empty<input id="rh" tabindex="-1" autocomplete="off"></label></div>'+
+  '<p class="muted" style="margin:0 0 12px">'+(STATIC?"Your details stay on your phone until you send the message to the cafe.":"We use your name and phone only to confirm this seat request, and delete it after 30 days.")+'</p><div id="rerr" role="alert" style="color:#9B2C1A;font-weight:600;min-height:24px"></div><button class="btn" type="submit">Send seat request</button></form><div id="resList">'+resList()+'</div></div>'+
+  '<div style="flex:1 1 340px" class="grid">'+sp.map(function(s){return '<div class="card"><h3>'+s[0]+'</h3><div class="muted">'+s[1]+"</div></div>";}).join("")+'<div class="card" style="background:var(--sand)"><h3>Little things</h3><div class="muted">Prayer rooms for men and women, free toothbrushes and toothpaste, women-friendly restrooms with changing pads, and workshops such as embroidery.</div></div></div></div></div>';
+}
+function vGallery(){var t=[["Garden seating","#CFE0D4"],["Fish pond","#BFD9E0"],["Mangut manyung","#EBC9B8"],["Indoor room","#E5D2B8"],["Bookshelf corner","#D8D5B6"],["Meeting room","#CFD8E0"]];return '<div class="wrap"><h2 class="t">Gallery</h2><p class="muted" style="margin-bottom:20px">Photos of the cafe go here. These tiles are placeholders until real photos are added.</p><div class="grid">'+t.map(function(x){return '<figure style="margin:0"><div class="ph" style="background:'+x[1]+'" role="img" aria-label="Photo placeholder: '+x[0]+'">'+x[0]+"</div></figure>";}).join("")+"</div></div>";}
+
+var VIEWS={home:vHome,menu:vMenu,cart:vCart,orders:vOrders,gallery:vGallery,visit:vVisit};
+var cur="home",timer=null;
+function route(){var h=location.hash.slice(1),m=/^table-(\d{1,2})$/.exec(h);if(m){S.table=m[1];save();cur="menu";}else cur=VIEWS[h]?h:"home";render(true);}
+function render(focus){
+  nav(cur);$("app").innerHTML=VIEWS[cur]();
+  document.title=(cur==="home"?"":ROUTES.filter(function(r){return r[0]===cur;})[0][1]+" | ")+"Javatoscana Garden Cafe";
+  wire();poll(true);
+  if(focus){window.scrollTo(0,0);$("app").focus({preventScroll:true});}
+}
+function poll(now){
+  clearTimeout(timer);if(STATIC)return;
+  var needO=cur==="orders"||(cur==="cart"&&S.last&&!cartCount()),needR=cur==="visit";
+  if(!needO&&!needR)return;
+  var run=function(){
+    var jobs=[];
+    if(needO&&S.mine.length)jobs.push(api("orders?ids="+S.mine.slice(-12).join(",")).then(function(j){j.orders.forEach(function(o){D.orders[o.id]=o;});var e=$("ordList");if(e)e.innerHTML=ordList();var d=$("dstat");if(d&&S.last&&D.orders[S.last.id])d.innerHTML=stBadge(D.orders[S.last.id].status);}));
+    if(needR&&S.res.length)jobs.push(api("reservations?ids="+S.res.slice(-12).join(",")).then(function(j){j.reservations.forEach(function(r){D.res[r.id]=r;});var e=$("resList");if(e)e.innerHTML=resList();}));
+    Promise.all(jobs).catch(function(){}).then(function(){timer=setTimeout(function(){poll(true);},8000);});
+  };
+  run();
+}
+function wire(){
+  var a=$("app"),q;
+  a.querySelectorAll("[data-tab]").forEach(function(b){b.onclick=function(){tab=b.getAttribute("data-tab");render();};});
+  a.querySelectorAll("[data-inc]").forEach(function(b){b.onclick=function(){var id=b.getAttribute("data-inc");S.cart[id]=Math.min(20,(S.cart[id]||0)+1);S.last=null;save();render();fb("[data-inc='"+id+"']");};});
+  a.querySelectorAll("[data-dec]").forEach(function(b){b.onclick=function(){var id=b.getAttribute("data-dec");S.cart[id]=Math.max(0,(S.cart[id]||0)-1);if(!S.cart[id])delete S.cart[id];save();render();fb("[data-dec='"+id+"']");};});
+  if(q=$("tb"))q.onchange=function(){S.table=this.value;save();};
+  if(q=$("nm"))q.oninput=function(){S.name=this.value;save();};
+  if(q=$("nt"))q.oninput=function(){S.note=this.value;save();};
+  a.querySelectorAll("[name=pay]").forEach(function(r){r.onchange=function(){S.pay=this.value;save();};});
+  if(q=$("place"))q.onclick=place;
+  if(q=$("more"))q.onclick=function(){S.last=null;save();};
+  a.querySelectorAll("[data-re]").forEach(function(b){b.onclick=function(){var rid=b.getAttribute("data-re");var o=D.orders[rid]||(S.hist||[]).filter(function(x){return x.id===rid;})[0];if(!o)return;S.cart={};o.items.forEach(function(i){if(item(i.id))S.cart[i.id]=i.q;});S.last=null;save();location.hash="#cart";};});
+  if(q=$("rf"))q.onsubmit=reserve;
+  if(q=$("cpo"))q.onclick=function(){copy(orderText(S.last),this);};
+  if(q=$("cps"))q.onclick=function(){copy(S.seatMsg,this);};
+}
+function fb(sel){var e=document.querySelector(sel);if(e)e.focus({preventScroll:true});}
+function place(){
+  var lines=cartLines(),btn=$("place"),err=$("err");
+  if(!lines.length)return;
+  if(!S.table){err.textContent="Please choose your table number first.";$("tb").focus();return;}
+  if(STATIC){S.seq=(S.seq||0)+1;var o0={id:"L"+S.seq,num:S.seq,table:S.table,name:S.name,note:S.note,items:lines.map(function(l){return{id:l.id,n:l.n,q:l.q};}),totalText:totalText(lines),payLabel:({qris:"QRIS (simulated)",card:"Card (simulated)",cash:"Pay at the counter"})[S.pay],status:"Ready to send",ts:Date.now()};S.hist=(S.hist||[]).concat([o0]).slice(-30);S.cart={};S.note="";S.last=o0;save();render(true);return;}
+  btn.disabled=true;btn.textContent="Sending...";err.textContent="";
+  post("orders",{table:S.table,name:S.name,note:S.note,pay:S.pay,hp:$("hp").value,items:lines.map(function(l){return{id:l.id,q:l.q};})}).then(function(r){
+    var o={id:r.id,num:r.num,table:r.table,name:S.name,note:S.note,items:r.items,totalText:r.totalText,payLabel:r.payLabel,status:r.status};
+    S.mine.push(r.id);S.mine=S.mine.slice(-30);D.orders[r.id]={id:r.id,num:r.num,table:r.table,items:r.items,totalText:r.totalText,status:r.status,ts:Date.now()};
+    S.cart={};S.note="";S.last=o;save();render(true);
+  }).catch(function(e){btn.disabled=false;btn.textContent="Send order to the kitchen";err.textContent=e.message||"Could not send. Please try again or ask the team.";});
+}
+function reserve(ev){
+  ev.preventDefault();
+  var err=$("rerr"),b=ev.target.querySelector("button[type=submit]");err.textContent="";
+  var body={name:$("rn").value,phone:$("rp").value,party:$("rg").value,day:$("rd").value,hour:$("rt").value,note:$("rx").value,hp:$("rh").value};
+  if(!body.name.trim()){err.textContent="Please enter your name.";$("rn").focus();return;}
+  if(!body.day){err.textContent="Please choose a date.";$("rd").focus();return;}
+  if(!body.hour){err.textContent="Please choose a time.";$("rt").focus();return;}
+  if(STATIC){S.seatMsg="Seat request - "+body.party+" guest"+(Number(body.party)>1?"s":"")+"\nName: "+body.name.trim()+(body.phone.trim()?"\nPhone: "+body.phone.trim():"")+"\nDate: "+body.day+" at "+body.hour+(body.note.trim()?"\nNote: "+body.note.trim():"");save();render();return;}
+  b.disabled=true;
+  post("reservations",body).then(function(r){
+    S.res.push(r.id);S.res=S.res.slice(-30);D.res[r.id]=r;save();
+    ev.target.reset();$("rg").value=2;err.style.color="#175A2A";err.textContent="Seat request sent. We will confirm it here, so check back soon.";b.disabled=false;
+    var e=$("resList");if(e)e.innerHTML=resList();
+  }).catch(function(e){err.style.color="#9B2C1A";err.textContent=e.message;b.disabled=false;});
+}
+window.addEventListener("hashchange",route);
+window.addEventListener("pagehide",function(){clearTimeout(timer);});
+(STATIC?Promise.resolve(SMENU):api("menu")).then(function(j){M=j;route();}).catch(function(){$("app").innerHTML='<div class="wrap"><h2 class="t">We could not load the menu</h2><p>Please check your connection and <a href="">try again</a>.</p></div>';});
+})();
+</script>
+</body>
+</html>
